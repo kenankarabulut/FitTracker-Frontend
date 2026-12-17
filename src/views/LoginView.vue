@@ -5,7 +5,7 @@
 </template>
 
 <script lang="ts">
-import '@okta/okta-signin-widget/dist/css/okta-sign-in.min.css'
+import '@okta/okta-signin-widget/css/okta-sign-in.min.css'
 import { oktaSignIn } from '../okta'
 
 export default {
